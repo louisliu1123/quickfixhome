@@ -1,0 +1,360 @@
+{
+  "project_name": "QuickFix Home",
+  "archetype": "Architectural Precision & Pure Domestic Confidence (High-Contrast Navy, Glacier Blue, Crisp Porcelain)",
+  "app_type": "marketing_site",
+  "design_vision": {
+    "summary": "An Awwwards Site-of-the-Day caliber digital flagship for QuickFix Home. Fuses Swiss structural typography, architectural grid precision, cinematic photo framing, and tactile mechanical micro-interactions. Escapes generic local handyman templates by treating home infrastructure as high-craft residential engineering.",
+    "emotional_tone": "Unwavering reliability, surgical precision, refreshing domestic calm, modern craftsmanship",
+    "theme": "Light mode primary with ultra-rich Deep Obsidian Navy (#0A1128 / #0F172A) accents and luminous Glacier Cerulean (#0284C7 / #38BDF8) active energy signals"
+  },
+  "color_palette": {
+    "primary_navy": "#0A142F",
+    "navy_surface": "#0F1E3D",
+    "navy_light": "#1E293B",
+    "brand_blue": "#0284C7",
+    "brand_blue_hover": "#0369A1",
+    "glacier_light": "#E0F2FE",
+    "glacier_soft": "#F0F9FF",
+    "surface_porcelain": "#F8FAFC",
+    "surface_white": "#FFFFFF",
+    "text_headings": "#0A142F",
+    "text_body": "#334155",
+    "text_muted": "#64748B",
+    "border_subtle": "#E2E8F0",
+    "border_strong": "#CBD5E1",
+    "success": "#0D9488",
+    "warning": "#F59E0B",
+    "rules": [
+      "NO full-screen muddy gradients. Use structural contrast with crisp 1px borders (#E2E8F0).",
+      "Header and sticky bars MUST use optical glass with solid base: 'backdrop-blur-xl bg-white/85 border-b border-slate-200/80'. Never completely transparent.",
+      "High contrast on all interactive states: buttons switch from Navy #0A142F to Glacier Blue #0284C7 with instant tactile crispness."
+    ]
+  },
+  "typography": {
+    "font_family_headings": "Plus Jakarta Sans, Cabinet Grotesk, system-ui, sans-serif",
+    "font_family_body": "Inter, system-ui, -apple-system, sans-serif",
+    "font_family_mono": "JetBrains Mono, monospace",
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight",
+      "subsection_h3": "text-xl sm:text-2xl font-bold tracking-tight text-slate-900",
+      "card_h4": "text-lg sm:text-xl font-bold text-slate-900",
+      "eyebrow_badge": "text-xs font-bold tracking-[0.2em] uppercase text-sky-600 font-mono",
+      "body_lead": "text-lg sm:text-xl text-slate-600 font-normal leading-relaxed",
+      "body_regular": "text-base text-slate-600 leading-relaxed",
+      "caption": "text-sm text-slate-500 font-medium"
+    },
+    "rules": [
+      "BANNED: Generic Inter for main H1/H2 titles. Use high-personality Plus Jakarta Sans / Cabinet styling with tight letter-spacing.",
+      "H1 ceiling strictly respected: max text-6xl on desktop, never text-7xl or text-8xl.",
+      "Eyebrows and stat indices use uppercase monospace tracking (font-mono tracking-widest)."
+    ]
+  },
+  "visual_enhancers": {
+    "kinetic_hero_signature": "Masked line-by-line reveal with Framer Motion (staggerChildren 0.12s, ease [0.16, 1, 0.3, 1]), accompanied by an architectural live service pulse badge ('98.8% on-time dispatch rate').",
+    "editorial_ribbon_marquee": "Slow, weighted horizontal ribbon ticker separating the hero and popular services. Displays: 'CERTIFIED MASTER PLUMBERS • EMERGENCY 24/7 HEATING • LICENSED ELECTRICAL CONTRACTORS • PRECISION INTERIOR FINISHES • 100% SATISFACTION GUARANTEE'.",
+    "clipped_photo_framing": "Images inside architectural rounded-2xl or rounded-3xl containers with a subtle 1px inner stroke border-slate-200/80 and glowing shadow-xl on hover.",
+    "tactile_micro_interactions": "Subtle translate-y hover lift (-4px) on service cards, magnetic feel on primary CTAs, and active pill highlights on search/category filters.",
+    "custom_svg_brand_mark": "Geometric architectural interlocking 'Q' and wrench/house glyph rendered cleanly in pure SVG and embedded in both Navbar and Favicon."
+  },
+  "image_urls": {
+    "hero_home": {
+      "url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob21lJTIwaW50ZXJpb3IlMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc5NjE5NjUyMXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Modern pristine living space protected by QuickFix Home craftsmanship",
+      "category": "Hero Section Showcase",
+      "usage": "Right visual hero anchor with floating interactive technician badge overlay"
+    },
+    "service_plumbing": {
+      "url": "https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxob21lJTIwcmVwYWlyJTIwcGx1bWJpbmclMjB0ZWNobmljaWFufGVufDB8fHx8MTc5NjE5NjUyMXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Master technician conducting diagnostic plumbing pipe repair",
+      "category": "Plumbing Repairs",
+      "usage": "Featured card in Popular Services & Services Catalog"
+    },
+    "service_hvac": {
+      "url": "https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Precision boiler and HVAC climate control calibration",
+      "category": "Air Conditioning and Heating",
+      "usage": "Services Catalog & Popular Services card"
+    },
+    "service_electrical": {
+      "url": "https://images.pexels.com/photos/35290675/pexels-photo-35290675.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Certified technician inspecting domestic electrical distribution and pump systems",
+      "category": "Electrical Services",
+      "usage": "Services Catalog & Popular Services card"
+    },
+    "service_painting": {
+      "url": "https://images.unsplash.com/photo-1693985120993-e9b203ce7631?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwyfHxwYWludGVyJTIwcGFpbnRpbmclMjB3YWxsJTIwaG9tZXxlbnwwfHx8fDE3OTYxOTY1MjZ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Professional interior wall painting and flawless roller finish",
+      "category": "Painting Services",
+      "usage": "Services Catalog card"
+    },
+    "service_general_maintenance": {
+      "url": "https://images.unsplash.com/photo-1676210134050-6f12c6898395?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHw0fHxob21lJTIwcmVwYWlyJTIwcGx1bWJpbmclMjB0ZWNobmljaWFufGVufDB8fHx8MTc5NjE5NjUyMXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Specialist executing comprehensive residential fixture maintenance",
+      "category": "General Home Maintenance",
+      "usage": "Services Catalog card"
+    },
+    "about_craftsmanship": {
+      "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob21lJTIwaW50ZXJpb3IlMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc5NjE5NjUyMXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Architecturally balanced warm residential interior",
+      "category": "About Us Storytelling",
+      "usage": "About page mission showcase visual anchor"
+    }
+  },
+  "site_structure_and_pages": {
+    "page_1_home": {
+      "route": "/",
+      "title": "QuickFix Home — Your Home, Our Priority.",
+      "sections": [
+        {
+          "name": "Navigation",
+          "details": "Sticky frosted glass header (z-50) with geometric SVG brand logo, links (Home, Services, Request a Service, About Us, Contact), emergency dispatch status indicator ('Live Dispatch: Active'), mobile full-screen slide drawer with backdrop blur, and primary CTA 'Request a Service'."
+        },
+        {
+          "name": "Kinetic Hero Section",
+          "details": "Asymmetric 12-column hero: Left (col-span-7) with kinetic reveal headline 'Your Home, Our Priority.', body lead outlining licensed rapid-dispatch residential care, primary CTA 'Request a Service' (routes to /request-service) + secondary 'Explore All Services' (routes to /services). Trust metrics pill: 4.9/5 from 3,800+ homes, 60-min emergency response, certified insured techs. Right (col-span-5) features architectural framed photo of modern home with floating interactive badge 'Master Tech Dispatched — 14 min ETA'."
+        },
+        {
+          "name": "Editorial Ribbon Ticker",
+          "details": "Slow kinetic marquee ribbon with subtle navy/sky typography dividing hero from service matrix."
+        },
+        {
+          "name": "Popular Services Grid",
+          "details": "Bento-style 3-card spotlight showing top 3 requested solutions: Plumbing Repairs, Electrical Services, AC & Heating. Each card features real high-res photography, diagnostic overview, pricing transparency indicator ('From $89 Diagnostic Fee'), and 'Book This Service' action which navigates to /request-service with pre-selected category parameter."
+        },
+        {
+          "name": "The QuickFix Standard (Interactive Value Props)",
+          "details": "4-column architectural guarantee grid: 1. Upfront Transparent Pricing (No surprise invoices), 2. Vetted & Insured Pros (Top 3% tradespeople), 3. Real-Time Tracking & Updates, 4. 100% Craftsmanship Warranty (30-day rework guarantee)."
+        },
+        {
+          "name": "Verified Customer Reviews",
+          "details": "High-fidelity testimonial carousel and masonry grid with 5-star ratings, homeowner name, neighborhood, verified service badge (e.g., 'Emergency Pipe Burst - Fixed in 42 mins'), and customer quote."
+        },
+        {
+          "name": "Action Banner CTA",
+          "details": "Architectural Navy card with electric sky accent inviting immediate service requests or emergency contact."
+        },
+        {
+          "name": "Footer",
+          "details": "Deep Navy contrast container with logo, company description, quick links, direct contacts (phone, email, 24/7 hotline), service areas, and social links (Instagram, LinkedIn, X, Facebook)."
+        }
+      ]
+    },
+    "page_2_services": {
+      "route": "/services",
+      "title": "Comprehensive Home Services — QuickFix Home",
+      "sections": [
+        {
+          "name": "Header & Search/Filter Toolbar",
+          "details": "Interactive search bar ('Search by problem, e.g. leak, AC blowing warm, drywall...') plus category filter pills: 'All (5)', 'Plumbing', 'Electrical', 'HVAC / Heating', 'Painting', 'General Maintenance'. Instant client-side filtering with empty-state recovery."
+        },
+        {
+          "name": "5 Service Cards Showcase",
+          "details": "Detailed architectural cards for all 5 required services: 1. Plumbing Repairs, 2. Electrical Services, 3. Air Conditioning and Heating, 4. Painting, 5. General Home Maintenance. Each card contains high-res photo, service badge, bulleted coverage list (e.g. leak detection, fixture swaps, rewiring), typical turnaround time, transparent starting rates, and an assertive 'Book Now' button that navigates directly to /request-service?service=[category]."
+        },
+        {
+          "name": "Diagnostic FAQ Accordion",
+          "details": "Collapsible answers to frequent homeowner inquiries regarding warranty, licensing, parts procurement, and emergency rush dispatch."
+        }
+      ]
+    },
+    "page_3_request_service": {
+      "route": "/request-service",
+      "title": "Book a Service — QuickFix Home",
+      "sections": [
+        {
+          "name": "Service Booking Matrix",
+          "details": "2-column layout. Left: Trust sidebar highlighting dispatch timeline, guarantees, and emergency hotline. Right: Multi-field validated booking form with fields: Full Name, Email Address, Phone Number, Complete Home Address (Street, City, Postal Code), Service Category dropdown (auto-fills from URL query parameter), Preferred Service Date, Preferred Time Slot, and Detailed Problem Description."
+        },
+        {
+          "name": "Validation & Submission State",
+          "details": "Real-time client-side validation + backend persistence via FastAPI endpoint (/api/service-requests). Includes loading spinner state, error banner if fields are invalid, and an immediate high-delight Success Confirmation Screen showing Booking Reference Number, scheduled window, and dispatch checklist."
+        }
+      ]
+    },
+    "page_4_about": {
+      "route": "/about",
+      "title": "About Us — Engineering Trust into Home Care",
+      "sections": [
+        {
+          "name": "Brand Manifesto & Hero",
+          "details": "Headline 'Built on the belief that home repair shouldn't be stressful.' Narrative on modernizing an outdated, untrustworthy local trade ecosystem."
+        },
+        {
+          "name": "Core Principles",
+          "details": "3 pillars: Radical Pricing Transparency, Surgical Technical Precision, and Respect for Your Living Space (shoe covers, pristine clean-up guaranteed)."
+        },
+        {
+          "name": "Our Standards & Stats",
+          "details": "Kinetic metric counters: '14,200+ Homes Restored', '4.92 Average Rating', '48 Master Technicians', '<45 min Emergency Response'."
+        },
+        {
+          "name": "Team & Trade Leadership",
+          "details": "Showcase of licensed trade directors leading plumbing, electrical, and HVAC safety protocols."
+        }
+      ]
+    },
+    "page_5_contact": {
+      "route": "/contact",
+      "title": "Contact QuickFix Home — 24/7 Dispatch & Support",
+      "sections": [
+        {
+          "name": "Contact Grid",
+          "details": "Left: Direct channels with clickable actions (Toll-Free Emergency Line, Dispatch Email, Central Headquarters address, Operating Hours with live 'Open Now' badge). Right: Interactive Contact & Inquiry Form (Name, Email, Phone, Subject, Message) connected to backend API (/api/contact-inquiries) with live toast confirmation via Sonner."
+        },
+        {
+          "name": "Interactive Location & Coverage Map Card",
+          "details": "Stylized visual coverage indicator showing primary metro service zones with guarantees for emergency perimeter radius."
+        }
+      ]
+    }
+  },
+  "backend_integration_spec": {
+    "api_base": "/api",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/api/service-requests",
+        "description": "Store homeowner service request into database with validation",
+        "payload": {
+          "fullName": "string",
+          "email": "string",
+          "phone": "string",
+          "address": "string",
+          "serviceCategory": "string",
+          "preferredDate": "string",
+          "preferredTime": "string",
+          "description": "string",
+          "urgency": "string"
+        },
+        "response": {
+          "success": true,
+          "bookingId": "QF-84920",
+          "status": "confirmed",
+          "message": "Service request received. A dispatch technician has been assigned."
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/api/service-requests",
+        "description": "Fetch submitted requests to verify database persistence"
+      },
+      {
+        "method": "POST",
+        "path": "/api/contact-inquiries",
+        "description": "Store customer inquiries and messages into database",
+        "payload": {
+          "name": "string",
+          "email": "string",
+          "phone": "string",
+          "subject": "string",
+          "message": "string"
+        },
+        "response": {
+          "success": true,
+          "inquiryId": "INQ-1042",
+          "message": "Message received. Our team will contact you shortly."
+        }
+      }
+    ]
+  },
+  "motion_and_interactions": {
+    "smooth_scrolling": "Lenis smooth scroll initialized at root layout for high-end cinematic momentum.",
+    "framer_motion_variants": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 24 },
+        "whileInView": { "opacity": 1, "y": 0 },
+        "viewport": { "once": true, "margin": "-60px" },
+        "transition": { "duration": 0.6, "ease": [0.16, 1, 0.3, 1] }
+      },
+      "stagger_container": {
+        "initial": {},
+        "animate": { "transition": { "staggerChildren": 0.1 } }
+      }
+    },
+    "micro_interactions": [
+      "Subtle hover shadow bleed on service cards (shadow-2xl shadow-sky-950/10)",
+      "Pill filter category switch transition using layoutId or instant spring",
+      "Form submission button morph into loading indicator then checkmark icon"
+    ]
+  },
+  "data_testid_manifest": {
+    "navigation": {
+      "navbar": "navbar-main",
+      "brand_logo": "brand-logo-link",
+      "nav_link_home": "nav-link-home",
+      "nav_link_services": "nav-link-services",
+      "nav_link_request": "nav-link-request-service",
+      "nav_link_about": "nav-link-about",
+      "nav_link_contact": "nav-link-contact",
+      "nav_cta_button": "nav-cta-request-service",
+      "mobile_menu_trigger": "mobile-menu-trigger",
+      "mobile_menu_close": "mobile-menu-close"
+    },
+    "home_page": {
+      "hero_heading": "hero-main-heading",
+      "hero_cta_request": "hero-cta-request-button",
+      "hero_cta_explore": "hero-cta-services-button",
+      "marquee_ticker": "marquee-services-ticker",
+      "popular_services_container": "popular-services-grid",
+      "service_card_prefix": "popular-service-card-",
+      "reviews_container": "customer-reviews-section",
+      "cta_banner_request": "banner-request-service-button"
+    },
+    "services_page": {
+      "search_input": "services-search-input",
+      "filter_button_prefix": "filter-btn-",
+      "service_card_prefix": "service-card-",
+      "book_button_prefix": "book-service-btn-"
+    },
+    "request_service_page": {
+      "form": "service-request-form",
+      "input_name": "service-request-name",
+      "input_email": "service-request-email",
+      "input_phone": "service-request-phone",
+      "input_address": "service-request-address",
+      "select_category": "service-request-category-select",
+      "input_date": "service-request-date",
+      "input_time": "service-request-time-select",
+      "input_description": "service-request-description",
+      "submit_button": "service-request-submit-button",
+      "confirmation_modal": "service-request-confirmation-screen",
+      "confirmation_booking_id": "confirmation-booking-id",
+      "confirmation_dismiss": "confirmation-dismiss-button"
+    },
+    "contact_page": {
+      "form": "contact-inquiry-form",
+      "input_name": "contact-input-name",
+      "input_email": "contact-input-email",
+      "input_phone": "contact-input-phone",
+      "input_subject": "contact-input-subject",
+      "input_message": "contact-input-message",
+      "submit_button": "contact-submit-button",
+      "success_message": "contact-success-banner"
+    },
+    "footer": {
+      "container": "footer-main",
+      "email_link": "footer-email-link",
+      "phone_link": "footer-phone-link",
+      "social_prefix": "footer-social-"
+    }
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms.",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 etc for icons. Use Lucide icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN.",
+    "Strictly adhere to the 5 requested pages (Home, Services, Request a Service, About Us, Contact) with clean React Router paths.",
+    "Ensure the Service Request form writes to the real FastAPI backend endpoint and provides seamless confirmation feedback.",
+    "All interactive elements MUST have the specified data-testid attributes."
+  ]
+}
